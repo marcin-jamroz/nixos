@@ -10,5 +10,6 @@
     libreoffice
     gedit
     android-tools
+    appimage-run
   ];
 }
