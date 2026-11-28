@@ -4,6 +4,11 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+  };
+
   # List System Programs
   environment.systemPackages = with pkgs; [
     wget
